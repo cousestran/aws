@@ -1,0 +1,16 @@
+# Demo Video Link
+
+Replace this with your demo video URL
+
+Example platforms:
+- YouTube: https://www.youtube.com/watch?v=your-video-id
+- Vimeo: https://vimeo.com/your-video-id
+- Loom: https://www.loom.com/share/your-video-id
+
+Video should include:
+1. Architecture overview
+2. AWS Console walkthrough
+3. Application functionality
+4. Scaling demonstration
+5. Security features
+6. Monitoring dashboard

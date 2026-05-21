@@ -1,0 +1,9 @@
+# Live URL
+
+Replace this with your live application URL
+
+Example:
+https://yourdomain.com
+
+Or CloudFront URL:
+https://d1234567890.cloudfront.net
